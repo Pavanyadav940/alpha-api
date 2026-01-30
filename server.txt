@@ -1,0 +1,4 @@
+added the server.text file 
+
+
+now adding the file from feature-logging branch
